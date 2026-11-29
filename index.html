@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stagg Plumbing | Drain Cleaning in your area</title>
-<meta name="description" content="Good drain cleaning starts with a proper inspection and ends with a result that lasts. Stagg Plumbing serves the local area with experienced technicia">
+<meta name="description" content="Good drain cleaning opens with a proper inspection and ends with a result that lasts. Stagg Plumbing serves the local area with experienced technician">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you charge by the hour or by the job?", "acceptedAnswer": {"@type": "Answer", "text": "By the job. You approve a flat written price before the first tool comes out, so the cost does not grow while the wall is open."}}, {"@type": "Question", "name": "Do I need a permit for plumbing work?", "acceptedAnswer": {"@type": "Answer", "text": "Routine repairs rarely need one. Water heater replacements and repipes often do, and the permit is handled as part of the job."}}, {"@type": "Question", "name": "Can you find a leak without opening the wall?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. Listening equipment and pressure tests narrow a hidden leak to a small area before anything is opened."}}, {"@type": "Question", "name": "How long should a water heater last?", "acceptedAnswer": {"@type": "Answer", "text": "Tank models typically run eight to twelve years; tankless units longer. Popping sounds and rust-colored hot water are the usual end-of-life signs."}}, {"@type": "Question", "name": "Is the repair guaranteed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parts and labor carry a written warranty, and our office schedules warranty callbacks directly."}}]}</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',Helvetica,Arial,sans-serif;color:#26312e;background:#f8f7f4;line-height:1.6}
+body{font-family:'Segoe UI',Helvetica,Arial,sans-serif;color:#26312e;background:#f8f7f4;line-height:1.65}
 .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
 .topbar{background:#fff;border-bottom:1px solid #e6e3dc}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
@@ -17,13 +18,22 @@ nav a:hover{color:#0e7490}
 .hero{background:linear-gradient(135deg,#0e7490,#155e75);color:#fff;padding:56px 0 46px}
 .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;opacity:.85;margin-bottom:10px}
 .hero h1{font-size:2.05rem;line-height:1.2;max-width:640px;margin-bottom:14px}
-.lede{max-width:600px;opacity:.95;margin-bottom:22px}
+.lede{max-width:640px;opacity:.95;margin-bottom:22px}
 .btn{display:inline-block;background:#fff;color:#0e7490;font-weight:600;padding:12px 26px;border-radius:6px;text-decoration:none}
 .trust{list-style:none;display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;font-size:.92rem}
 .trust li::before{content:"\2713";margin-right:8px;font-weight:700}
 section.block{padding:42px 0}
 h2{font-size:1.4rem;color:#0e7490;margin-bottom:14px}
-section.block p{max-width:680px;margin-bottom:12px;color:#3c4741}
+section.block p{max-width:700px;margin-bottom:12px;color:#3c4741}
+ul.ticks, ol.steps{max-width:700px;margin:6px 0 4px 0;padding-left:0;list-style:none}
+ul.ticks li{padding:7px 0 7px 26px;position:relative;color:#3c4741}
+ul.ticks li::before{content:"\2713";position:absolute;left:0;color:#0e7490;font-weight:700}
+ol.steps{counter-reset:step}
+ol.steps li{counter-increment:step;padding:9px 0 9px 44px;position:relative;color:#3c4741}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:9px;width:28px;height:28px;border-radius:50%;background:#0e7490;color:#fff;font-weight:700;text-align:center;line-height:28px;font-size:.9rem}
+.midcta{background:#fff;border-left:4px solid #0e7490;border-radius:8px;padding:20px 24px;max-width:700px;margin:8px auto;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.midcta p{margin:0;font-size:1.05rem}
+.midcta a{color:#0e7490;font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
 .card{background:#fff;border:1px solid #e8e5de;border-radius:10px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
 .card h3{font-size:1.02rem;margin-bottom:8px;color:#26312e}
@@ -31,10 +41,11 @@ section.block p{max-width:680px;margin-bottom:12px;color:#3c4741}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 .chips li{background:#fff;border:1px solid #e0ddd5;border-radius:999px;padding:6px 16px;font-size:.9rem}
 .alt{background:#fff;border-top:1px solid #eceae3;border-bottom:1px solid #eceae3}
+.faq{margin-bottom:18px}
+.faq h3{font-size:1.02rem;color:#26312e;margin-bottom:5px}
 .ctaband{background:#0e7490;color:#fff;text-align:center;padding:46px 20px}
 .ctaband h2{color:#fff}
 .ctaband p{max-width:620px;margin:0 auto}
-.ctaband a{color:#fff;font-weight:700}
 footer{background:#202723;color:#b9c2bc;padding:32px 0 26px;font-size:.88rem}
 footer a{color:#dfe7e1}
 .foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
@@ -49,9 +60,10 @@ footer a{color:#dfe7e1}
     <span class="brand">Stagg Plumbing</span>
     <nav>
       <a href="#service">Service</a>
-      <a href="#services">More services</a>
+      <a href="#process">Process</a>
       <a href="#areas">Areas</a>
-      <a href="#contact">Contact</a>
+      <a href="#faq">FAQ</a>
+      <a href="#quote">Contact</a>
     </nav>
   </div>
 </header>
@@ -59,8 +71,8 @@ footer a{color:#dfe7e1}
   <div class="wrap">
     <p class="eyebrow">Plumbing &middot; Local service</p>
     <h1>Professional drain cleaning</h1>
-    <p class="lede">Good drain cleaning starts with a proper inspection and ends with a result that lasts. Stagg Plumbing serves the local area with experienced technicians and written quotes.</p>
-    <p><a class="btn" href="#contact">Get a free quote</a></p>
+    <p class="lede">Good drain cleaning opens with a proper inspection and ends with a result that lasts. Stagg Plumbing serves the local area with experienced technicians and itemized quotes.</p>
+    <p><a class="btn" href="#quote">Get a free quote</a></p>
     <ul class="trust">
       <li>Licensed plumbers</li>
       <li>Upfront pricing</li>
@@ -72,37 +84,145 @@ footer a{color:#dfe7e1}
   <div class="wrap">
     <h2>What is included</h2>
     <p>Slow drains and full blockages cleared with snakes and jetting, with camera checks for repeat problems.</p>
-    <p>Most reputable crews follow the same pattern: inspect first, quote in writing, then schedule. Emergency work is the exception, and even there you should get the price before the tools come out.</p>
-  </div>
-</section>
-<section class="block alt" id="services">
-  <div class="wrap">
-    <h2>More from Stagg Plumbing</h2>
-    <div class="cards">
-      <div class="card"><h3>Water Heater Service</h3><p>Repair and replacement of tank and tankless water heaters, sized to the household.</p></div>
-      <div class="card"><h3>Fixture Installation</h3><p>Faucets, toilets, sinks and showers installed cleanly, with old fittings hauled away.</p></div>
-      <div class="card"><h3>Emergency Repairs</h3><p>Burst pipes, failed water heaters and major leaks handled on short notice, days and weekends.</p></div>
-      <div class="card"><h3>Leak Detection</h3><p>Hidden leaks found with listening equipment before they become wall or floor damage.</p></div>
-    </div>
-  </div>
-</section>
-<section class="block" id="areas">
-  <div class="wrap">
-    <h2>Service areas</h2>
-    <p>Most jobs are booked inside a tight local radius, with same-day emergency slots. Confirm the trip charge when you call.</p>
-    
+    <ul class="ticks">
+      <li>A flat, written price approved before any work begins</li>
+      <li>Parts and fittings that meet code, with old parts hauled away</li>
+      <li>A labor warranty on paper</li>
+      <li>Shutoff valves and visible supply lines checked while the specialist is on site</li>
+    </ul>
+    <p>A typical first visit opens with a walkthrough and a itemized quote before any work begins. Good crews photograph what they find, explain the options at more than one price point, and leave the site clean when they finish.</p>
+    <p>Good plumbing work is invisible when it is finished: no drips, no hammering pipes, and every fitting left accessible for next time.</p>
   </div>
 </section>
 <section class="block alt">
   <div class="wrap">
-    <h2>Why homeowners choose us</h2>
-    <p>The crews worth hiring inspect first, quote in writing and guarantee the repair. Prices are agreed before work starts, and the same team answers if anything needs a second look.</p>
+    <h2>Understanding drain cleaning</h2>
+    <p>Most plumbing failures announce themselves quietly: pressure drifting down, a water heater taking longer, a bill creeping up. Catching the pattern early is the difference between a fitting and a floor replacement.</p>
+    <p>Water quality shapes plumbing life. Hard water shortens water heaters, eats fixture cartridges and scales up older pipe, and that is why two identical houses can need very different maintenance.</p>
   </div>
 </section>
-<section class="ctaband" id="contact">
+<section class="block alt" id="signs">
+  <div class="wrap">
+    <h2>Signs you need drain cleaning</h2>
+    <p>Most drain cleaning calls start with one of these. Any one of them is worth a professional look, because small problems in this trade grow on a schedule of their own.</p>
+    <ul class="ticks">
+      <li>Damp spots, warm floors or mildew smells with no visible leak</li>
+      <li>Water pressure dropping across the whole house</li>
+      <li>Shutoff valves that no longer close fully</li>
+      <li>Drains gurgling or smelling between uses</li>
+      <li>A water heater that takes longer to heat or makes popping sounds</li>
+      <li>Unexplained spikes in the water bill</li>
+    </ul>
+  </div>
+</section>
+<section class="block" id="process">
+  <div class="wrap">
+    <h2>Our drain cleaning process</h2>
+    <ol class="steps">
+      <li><strong>Diagnosis.</strong> The first step is finding the actual fault: listening equipment for hidden leaks, cameras for drain lines, pressure tests for supply lines. Guessing is how small repairs become big ones.</li>
+      <li><strong>Flat written price.</strong> You approve a flat price before the work starts. Surprises behind a wall are re-quoted, never silently added.</li>
+      <li><strong>Repair.</strong> Repairs use code-compliant parts, and anything removed is hauled away. The work area is left the way it was found.</li>
+      <li><strong>Testing.</strong> Every repair is tested before it is called done: pressure tested, leak checked, and run through a full cycle.</li>
+      <li><strong>Warranty.</strong> Parts and labor carry a written warranty, and our office honors it with a callback, not a phone tree.</li>
+    </ol>
+  </div>
+</section>
+<div class="wrap" id="quote">
+  <div class="midcta">
+    <p>For quotes and scheduling, contact <a href="https://staggplumbing.com/">plumbing services</a>.</p>
+  </div>
+</div>
+<section class="block" id="cost">
+  <div class="wrap">
+    <h2>What affects the cost</h2>
+    <p>Emergency calls outside business hours carry a premium at any honest shop; booked work is the cheaper path whenever the situation allows it.</p>
+    <p>Price depends on access, parts and time, in that order. The same repair costs less in an open basement than behind a finished wall, and so flat quotes follow diagnosis rather than a phone guess.</p>
+    <p>Replacing a failing part on your schedule costs less than replacing it after it fails, because the second version includes the water damage.</p>
+  </div>
+</section>
+<section class="block alt">
+  <div class="wrap">
+    <h2>Why acting now saves money</h2>
+    <p>Water damage is the multiplier. The repair itself rarely gets much more expensive with time, but everything the water touches does.</p>
+    <p>Winter is the hard season for plumbing: uninsulated lines freeze, water heaters work their longest hours, and holiday kitchens push drains to their limits. A check before the cold sets in, hose bibs disconnected, exposed pipe insulated, the water heater flushed, prevents the calls nobody wants to make in January.</p>
+  </div>
+</section>
+<section class="block" id="questions">
+  <div class="wrap">
+    <h2>Questions to ask any plumbing company</h2>
+    <ul class="ticks">
+      <li>What warranty covers parts and labor?</li>
+      <li>Who comes out, an employee or a subcontractor?</li>
+      <li>Are permits included where they are required?</li>
+      <li>Do you test the repair before leaving?</li>
+      <li>Are you licensed and insured in this state?</li>
+    </ul>
+  </div>
+</section>
+<section class="block alt">
+  <div class="wrap">
+    <h2>Mistakes that cost homeowners</h2>
+    <ul class="ticks">
+      <li>Accepting a firm price over the phone for a fault nobody has diagnosed yet</li>
+      <li>Choosing hourly billing on an unknown fault, where slow diagnosis becomes your expense</li>
+      <li>Skipping the permit on work that needs one, which surfaces again at the next home sale</li>
+      <li>Ignoring a running toilet for months, a small part costing a few dollars against a climbing water bill</li>
+      <li>Treating chemical drain cleaner as a maintenance plan, which eats older pipes while fixing nothing</li>
+    </ul>
+  </div>
+</section>
+<section class="block alt" id="areas">
+  <div class="wrap">
+    <h2>Service areas</h2>
+    <p>Most jobs are booked inside a tight local radius, with same-day emergency slots. Confirm the trip charge when you call.</p>
+    <p>In the local area, the calls that turn into drain cleaning jobs typically start that same way: something small was noticed weeks earlier and watched in place of checked. The pattern holds from the metro area to the suburbs: early looks are cheap, established problems are not.</p>
+    
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <h2>Why homeowners choose us</h2>
+    <p>A reliable plumber shows you the fault, prices the fix flat, and tests the repair in front of you before leaving. Anything vaguer is a callback waiting to happen.</p>
+    <p>The plumbers worth saving in your phone answer directly, quote before they open a wall, and guarantee the repair. Ask about the warranty on parts and labor before agreeing to anything.</p>
+  </div>
+</section>
+<section class="block alt">
+  <div class="wrap">
+    <h2>Our guarantee</h2>
+    <p>Parts and labor are covered by a written warranty. If a repair fails inside the window, the callback is free and goes to the front of the schedule, because a warranty that takes three weeks to honor is not one.</p>
+  </div>
+</section>
+<section class="block alt">
+  <div class="wrap">
+    <h2>How to prepare for your visit</h2>
+    <p>Clear the cabinet under the sink or the space around the water heater before the appointment, and know where the main shutoff is. If the problem is intermittent, a photo or short video on your phone saves real diagnostic time.</p>
+  </div>
+</section>
+<section class="block" id="services">
+  <div class="wrap">
+    <h2>More from Stagg Plumbing</h2>
+    <div class="cards">
+      <div class="card"><h3>Emergency Repairs</h3><p>Burst pipes, failed water heaters and major leaks handled on short notice, days and weekends.</p></div>
+      <div class="card"><h3>Water Heater Service</h3><p>Repair and replacement of tank and tankless water heaters, sized to the buildinghold.</p></div>
+      <div class="card"><h3>Fixture Installation</h3><p>Faucets, toilets, sinks and showers installed cleanly, with old fittings hauled away.</p></div>
+      <div class="card"><h3>Leak Detection</h3><p>Hidden leaks found with listening equipment before they become wall or floor damage.</p></div>
+    </div>
+  </div>
+</section>
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <h2>Common questions about drain cleaning</h2>
+      <div class="faq"><h3>Do you charge by the hour or by the job?</h3><p>By the job. You approve a flat written price before the first tool comes out, so the cost does not grow while the wall is open.</p></div>
+      <div class="faq"><h3>Do I need a permit for plumbing work?</h3><p>Routine repairs rarely need one. Water heater replacements and repipes often do, and the permit is handled as part of the job.</p></div>
+      <div class="faq"><h3>Can you find a leak without opening the wall?</h3><p>Usually, yes. Listening equipment and pressure tests narrow a hidden leak to a small area before anything is opened.</p></div>
+      <div class="faq"><h3>How long should a water heater last?</h3><p>Tank models typically run eight to twelve years; tankless units longer. Popping sounds and rust-colored hot water are the usual end-of-life signs.</p></div>
+      <div class="faq"><h3>Is the repair guaranteed?</h3><p>Yes. Parts and labor carry a written warranty, and our office schedules warranty callbacks directly.</p></div>
+  </div>
+</section>
+<section class="ctaband">
   <div class="wrap">
     <h2>Ready to get started?</h2>
-    <p>The fastest next step is a quote from <a href="https://staggplumbing.com/">plumbing services</a>.</p>
+    <p>Request your free written quote through the link above. Most appointments are scheduled within the week.</p>
   </div>
 </section>
 <footer>
@@ -112,8 +232,8 @@ footer a{color:#dfe7e1}
       <p>Plumbing in your area</p>
     </div>
     <div>
-      <p>Looking for help in another area? See <a href="https://parisali144.github.io/alaskapestpros-us/">a network partner</a>.</p>
-      <p>More about plumbing: <a href="https://en.wikipedia.org/wiki/Plumbing">Wikipedia</a>.</p>
+      <p>Our network includes <a href="https://parisali144.github.io/alaskapestpros-us/">this partner service</a>.</p>
+      <p>Background on the trade: <a href="https://en.wikipedia.org/wiki/Plumbing">Wikipedia</a>.</p>
     </div>
   </div>
   <div class="wrap foot-bottom"><p>&copy; 2026 Stagg Plumbing. All rights reserved.</p></div>
